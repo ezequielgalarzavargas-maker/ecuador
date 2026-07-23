@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecuador Tourism Map</title>
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <h1>Ecuador Tourism Map</h1>
+    <p>Click on a province to see tourism information.</p>
+    
+    <div class="container" style="position: relative; display: inline-block;">
+        <img src="ecuador mapa.jpg" alt="Map of Ecuador" style="width: 960px; max-width: 100%; display: block;">
+        
+<!-- REGION INSULAR -->
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 13.9%; left: 16.9%;" onclick="showInfo('Galapagos')" title="Galápagos"></button>
+
+<!-- COSTA -->
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 12.8%; left: 39.1%;" onclick="showInfo('Esmeraldas')" title="Esmeraldas"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 38.6%; left: 28.9%;" onclick="showInfo('Manabi')" title="Manabí"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 56.6%; left: 23.6%;" onclick="showInfo('SantaElena')" title="Santa Elena"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 56.2%; left: 36.3%;" onclick="showInfo('Guayas')" title="Guayas"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 50.8%; left: 40.7%;" onclick="showInfo('LosRios')" title="Los Ríos"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 71.8%; left: 34.5%;" onclick="showInfo('ElOro')" title="El Oro"></button>
+
+<!-- SIERRA -->
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 12.5%; left: 65.2%;" onclick="showInfo('Carchi')" title="Carchi"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 18.5%; left: 59.0%;" onclick="showInfo('Imbabura')" title="Imbabura"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 25.4%; left: 53.6%;" onclick="showInfo('Pichincha')" title="Pichincha"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 26.8%; left: 44.8%;" onclick="showInfo('SantoDomingo')" title="Santo Domingo"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 37.1%; left: 51.5%;" onclick="showInfo('Cotopaxi')" title="Cotopaxi"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 41.5%; left: 52.4%;" onclick="showInfo('Tungurahua')" title="Tungurahua"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 46.8%; left: 47.3%;" onclick="showInfo('Bolivar')" title="Bolívar"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 48.0%; left: 51.0%;" onclick="showInfo('Chimborazo')" title="Chimborazo"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 62.8%; left: 49.3%;" onclick="showInfo('Canar')" title="Cañar"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 66.0%; left: 48.1%;" onclick="showInfo('Azuay')" title="Azuay"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 84.1%; left: 44.8%;" onclick="showInfo('Loja')" title="Loja"></button>
+
+<!-- ORIENTE (AMAZONÍA) -->
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 21.6%; left: 75.3%;" onclick="showInfo('Sucumbios')" title="Sucumbíos"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 37.6%; left: 62.6%;" onclick="showInfo('Napo')" title="Napo"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 29.8%; left: 73.8%;" onclick="showInfo('Orellana')" title="Orellana"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 44.4%; left: 60.5%;" onclick="showInfo('Pastaza')" title="Pastaza"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 58.2%; left: 59.0%;" onclick="showInfo('MoronaSantiago')" title="Morona Santiago"></button>
+<button class="province" style="position: absolute; transform: translate(-50%, -50%); top: 84.4%; left: 47.9%;" onclick="showInfo('ZamoraChinchipe')" title="Zamora Chinchipe"></button>
+    </div>
+
+    <div id="info">
+        <h2>Welcome</h2>
+        <p>Select a pro vince to view tourism information.</p>
+    </div>
+
+    <script>
+        const tourism = {
+            Azuay: "Pollution: 55%<br>Waste: 60%<br>Deforestation: 35%<br>Uses of natural resources: 75%",
+    Bolivar: "Pollution: 30%<br>Waste: 40%<br>Deforestation: 45%<br>Uses of natural resources: 80%",
+    Canar: "Pollution: 40%<br>Waste: 45%<br>Deforestation: 40%<br>Uses of natural resources: 75%",
+    Carchi: "Pollution: 25%<br>Waste: 35%<br>Deforestation: 30%<br>Uses of natural resources: 70%",
+    Chimborazo: "Pollution: 45%<br>Waste: 50%<br>Deforestation: 40%<br>Uses of natural resources: 80%",
+    Cotopaxi: "Pollution: 60%<br>Waste: 55%<br>Deforestation: 45%<br>Uses of natural resources: 85%",
+    ElOro: "Pollution: 75%<br>Waste: 70%<br>Deforestation: 60%<br>Uses of natural resources: 90%",
+    Esmeraldas: "Pollution: 70%<br>Waste: 65%<br>Deforestation: 85%<br>Uses of natural resources: 95%",
+    Galapagos: "Pollution: 20%<br>Waste: 45%<br>Deforestation: 5%<br>Uses of natural resources: 65%",
+    Guayas: "Pollution: 80%<br>Waste: 85%<br>Deforestation: 55%<br>Uses of natural resources: 95%",
+    Imbabura: "Pollution: 40%<br>Waste: 45%<br>Deforestation: 35%<br>Uses of natural resources: 75%",
+    Loja: "Pollution: 35%<br>Waste: 40%<br>Deforestation: 30%<br>Uses of natural resources: 70%",
+    LosRios: "Pollution: 65%<br>Waste: 60%<br>Deforestation: 50%<br>Uses of natural resources: 85%",
+    Manabi: "Pollution: 70%<br>Waste: 65%<br>Deforestation: 55%<br>Uses of natural resources: 90%",
+    MoronaSantiago: "Pollution: 35%<br>Waste: 45%<br>Deforestation: 40%<br>Uses of natural resources: 80%",
+    Napo: "Pollution: 30%<br>Waste: 40%<br>Deforestation: 35%<br>Uses of natural resources: 75%",
+    Orellana: "Pollution: 40%<br>Waste: 45%<br>Deforestation: 50%<br>Uses of natural resources: 85%",
+    Pastaza: "Pollution: 35%<br>Waste: 40%<br>Deforestation: 35%<br>Uses of natural resources: 75%",
+    Pichincha: "Pollution: 85%<br>Waste: 80%<br>Deforestation: 45%<br>Uses of natural resources: 90%",
+    SantaElena: "Pollution: 60%<br>Waste: 55%<br>Deforestation: 40%<br>Uses of natural resources: 80%",
+    SantoDomingo: "Pollution: 55%<br>Waste: 55%<br>Deforestation: 60%<br>Uses of natural resources: 80%",
+    Sucumbios: "Pollution: 70%<br>Waste: 60%<br>Deforestation: 65%<br>Uses of natural resources: 90%",
+    Tungurahua: "Pollution: 60%<br>Waste: 55%<br>Deforestation: 40%<br>Uses of natural resources: 85%",
+    ZamoraChinchipe: "Pollution: 30%<br>Waste: 40%<br>Deforestation: 30%<br>Uses of natural resources: 70%"
+        };
+
+        function showInfo(province) {
+            document.getElementById("info").innerHTML = "<h2>" + province.replace(/([A-Z])/g, ' $1').trim() + "</h2><p>" + tourism[province] + "</p>";
+        }
+    </script>
+</body>
+</html>

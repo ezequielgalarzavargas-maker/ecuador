@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e0f2fe; /* Azul pastel muy suave y fresco */
+    text-align: center;
+    margin: 20px;
+    color: #334155; /* Texto gris oscuro suave, mejor legibilidad */
+}
+
+h1 {
+    color: #1e293b;
+}
+
+.container {
+    position: relative;
+    display: inline-block;
+}
+
+.container img { 
+    width: 960px;
+    max-width: 100%;
+    display: block;
+    border-radius: 12px; /* Esquinas redondeadas para combinar con el estilo suave */
+}
+
+.province {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #38bdf8; /* Azul pastel vivo para los puntos */
+    border: 2px solid white;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.province:hover {
+    transform: translate(-50%, -50%) scale(1.3);
+    background-color: #fde047; /* Amarillo pastel al pasar el ratón */
+}
+
+#info {
+    margin: 20px auto;
+    max-width: 900px;
+    background: #23a2bea6; /* Caja blanca limpia y elegante */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Sombra muy tenue y bonita */
+}
